@@ -1,0 +1,43 @@
+.env
+.env.*
+*.env
+*.env.*
+__pycache__/
+*.pyc
+instance/
+.wenv
+w.env
+# SQLite database files
+*.db
+*.sqlite3
+# VSCode settings
+.vscode/
+# macOS
+.DS_Store
+# Python virtual environments
+venv/
+.envrc
+# Coverage reports
+htmlcov/
+.coverage
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Local config
+*.local
+# Secrets
+secrets.*
+# Alembic migration files
+migrations/
+# Cloudinary cache
+.cloudinary/
+# Pytest cache
+.pytest_cache/
+# mypy cache
+.mypy_cache/
+# FastAPI static files
+static/
+media/
+# Flask instance folder
+instance/
+# Log files
+*.log
